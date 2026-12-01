@@ -4,7 +4,7 @@ def call() {
     echo "Starting OWASP Dependency-Check..."
 
     dependencyCheck(
-        odcInstallation: 'OWASP-12.2.2',
+        odcInstallation: 'OWASP',
         additionalArguments: '--scan ./ --format XML --nvdApiDelay 8000'
     )
 
