@@ -1,3 +1,4 @@
+
 def call(String installationName, String projectKey, String projectName) {
 
     echo "Starting SonarQube Analysis..."
@@ -15,6 +16,3 @@ def call(String installationName, String projectKey, String projectName) {
     echo "SonarQube Analysis Completed."
 }
 
-
-    echo "SonarQube Analysis Completed."
-}
