@@ -1,0 +1,17 @@
+
+def call(String installationName, String projectKey, String projectName) {
+
+    echo "Starting SonarQube Analysis..."
+
+    withSonarQubeEnv('sonar-qube') {
+        sh """
+            sonar-scanner \
+            -Dsonar.projectKey=${projectKey} \
+            -Dsonar.projectName=${projectName} \
+            -Dsonar.sources=. \
+            -Dsonar.host.url=\$SONAR_HOST_URL
+        """
+    }
+
+    echo "SonarQube Analysis Completed."
+}
